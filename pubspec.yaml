@@ -1,0 +1,25 @@
+name: offline_store_visit
+description: Offline-first field visit tracker
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_bloc: ^9.1.1
+  sqflite: ^2.4.2
+  path: ^1.9.1
+  dio: ^5.8.0+1
+  connectivity_plus: ^6.1.4
+  internet_connection_checker_plus: ^2.7.2
+  uuid: ^4.5.1
+  intl: ^0.20.2
+  workmanager: ^0.10.10
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  sqflite_common_ffi: ^2.3.6
+flutter:
+  uses-material-design: true
